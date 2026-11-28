@@ -68,28 +68,36 @@ file (format: header of scripts/questions.py). Answer by number: `questions.py a
 
 ## Q-8
 - Refs: 0.1.0-12
-- Status: open
+- Status: answered
 - Asked: 2026-11-28
 - Question: Retro 0.1.0-12, P1: ¿test combinatorio del filtro de teléfonos (prefijo × separador × fecha ISO)?
 - Recommendation: Aplicar: test combinatorio de prefijos × separadores de _SEP × fecha en tests/test_filters.py
+- Answer: ok
+- Answered: 2026-11-28
 
 ## Q-9
 - Refs: 0.1.0-12
-- Status: open
+- Status: answered
 - Asked: 2026-11-28
 - Question: Retro 0.1.0-12, P2: ¿regla en REVIEW.md para excepciones a filtros de datos personales?
 - Recommendation: Aplicar: una línea en REVIEW.md sobre buscar el falso negativo en excepciones a filtros de datos personales
+- Answer: ok
+- Answered: 2026-11-28
 
 ## Q-10
 - Refs: 0.1.0-12
-- Status: open
+- Status: answered
 - Asked: 2026-11-28
 - Question: Retro 0.1.0-12, P3: ¿actualizas la copia local ../Galivelop-workflow a v0.9.1?
 - Recommendation: Hazlo tú cuando puedas: git -C ../Galivelop-workflow fetch --tags && git -C ../Galivelop-workflow checkout v0.9.1
+- Answer: ok
+- Answered: 2026-11-28
 
 ## Q-11
 - Refs: 0.1.0-12
-- Status: open
+- Status: answered
 - Asked: 2026-11-28
 - Question: ¿Confirmas la subida directa de 0.1.0-12 a main?
 - Recommendation: Sí, subir directo a main tras aplicar lo aprobado, reviewed.sh y CI en verde
+- Answer: ok
+- Answered: 2026-11-28

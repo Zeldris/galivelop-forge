@@ -123,3 +123,7 @@ creada.
 - Los puertos fallan cerrados: nunca se finge una medida ni un cerrojo de grun (ADR 0013).
 - Un chequeo nuevo en un validador que sirve a varios llamadores (por ejemplo `_narration`, de SFT y de DPO) nombra a
   todos los llamadores y qué lado cambia; un lado que no debía endurecerse es un hallazgo. (criterio)
+- Una excepción a un filtro de datos personales (algo que se quita o se perdona antes de detectar, como la fecha ISO
+  de `_has_phone`) se revisa buscando el falso negativo: el caso que antes se rechazaba y ahora pasa, con cada
+  prefijo y separador que acepta el detector. (check: `test_date_exception_never_hides_a_phone` para teléfonos;
+  criterio para correos y nombres)

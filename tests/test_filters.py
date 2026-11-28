@@ -125,6 +125,19 @@ class PersonalData(unittest.TestCase):
                      "91  2026-07-21", "(91) 2026-07-21", "91 - 2026-07-21", "91. 2026-07-21"):
             self.assertEqual(personal_data(text)[0], RULE_PHONE, text)
 
+    def test_date_exception_never_hides_a_phone(self):
+        # Every prefix and separator the phone detector accepts, around a date: the date exception (0.1.0-12) must
+        # not open a hole, and a lone date must stay a non-phone whatever punctuation surrounds it.
+        date = "2026-07-21"
+        seps = (" ", "  ", ".", "-", " - ", "/", " / ", "\u2013", "\u2014", "\u00a0", ". ")
+        for prefix in ("91", "(91)", "+34", "( 91 )"):
+            for sep in seps:
+                for text in (prefix + sep + date, date + sep + prefix.strip("()+ ")):
+                    self.assertEqual((personal_data(text) or ("not detected",))[0], RULE_PHONE, repr(text))
+        for before, after in (("", ""), ("(", ")"), ("el ", "."), ("[", "]"), ("«", "»"), ("", ", y"), ("", "/22")):
+            text = before + date + after
+            self.assertIsNone(personal_data(text), repr(text))
+
 
 class Teacher(unittest.TestCase):
     def test_closed_teacher_is_rejected_with_the_reason(self):
