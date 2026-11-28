@@ -51,5 +51,9 @@ exportado y nunca ejecuta los scripts.
   11 categorías, sin errores de lectura. Pasan los filtros 179: 165 de `mistral:mistral-large-latest` (no está en la
   lista) y 30 de `gemini:gemini-flash-latest` (cerrado) se rechazan; 5 falsos teléfonos se arreglaron en 0.1.0-12.
   Para regenerar conviene usar solo maestros de la lista (Groq, SambaNova, Cloudflare).
-- Falta validar el DPO contra un export real (`live-dpo.jsonl`): lo genera la persona en su equipo con
-  `generar-dataset-dpo.sh` y `npm run export-dpo-dataset` (Ollama en marcha). Es el «Pasa si» de la 0.1.0.
+- **DPO validado contra un export real** (2026-11-28, en la Deck de la persona, sin copiarlo; generado por la sesión
+  con su permiso, `./generar-dataset-dpo.sh -- --limit=10` y `npm run export-dpo-dataset`): 485 pares (403 de
+  captura en vivo, 82 sintéticos), sin errores de lectura. Pasan los filtros 363, todos de
+  `cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast`; se rechazan por maestro 109 de `mistral:mistral-large-latest`
+  y 13 de `gemini:gemini-flash-latest`. Ningún rechazo por datos personales. En el entorno de Tarkor fallaron Cerebras
+  (402, sin cuota), Mistral (403, plan) y SambaNova (401, clave inválida): solo respondió Cloudflare.
