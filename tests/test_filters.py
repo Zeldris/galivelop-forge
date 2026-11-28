@@ -121,7 +121,8 @@ class PersonalData(unittest.TestCase):
 
     def test_phone_next_to_or_shaped_like_a_date_is_still_rejected(self):
         for text in ("612-345-678", "el 2026-07-21 llama al 612 345 678", "91 2026-07-21", "2026-07-21 612",
-                     "+34 2026-07-21"):
+                     "+34 2026-07-21",
+                     "91  2026-07-21", "(91) 2026-07-21", "91 - 2026-07-21", "91. 2026-07-21"):
             self.assertEqual(personal_data(text)[0], RULE_PHONE, text)
 
 
