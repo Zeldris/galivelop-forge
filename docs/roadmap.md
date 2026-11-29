@@ -57,7 +57,9 @@ el GVE se usa por CLI en subproceso; el candidato es `qwen2.5-1.5b-instruct:gguf
   `en curso`: leído Tarkor (2026-11-29). `npm run -s rag-eval -- --json --narrar` en `backend/` (`IA_PERFIL=deck`);
   work = casos por defecto (470), reserve = `--casos ia/rag-casos-reserva.jsonl`; el narrador sale solo de la variable
   `OLLAMA_MODEL_NARRADOR` (solo Ollama; un GGUF se importa con `ollama create`). La evidencia actual de n5 del GVE es
-  de Tarkor 60cc6b6 con `tarkor-narrador-llama31`. Espera a Q-17 y Q-18.
+  de Tarkor 60cc6b6 con `tarkor-narrador-llama31`. Decidido (Q-17, Q-18): se reutiliza esa como la del modelo actual y
+  el candidato se corre en un worktree de Tarkor en 60cc6b6, como `tarkor-narrador-qwen25` (el `Modelfile.llama31`
+  con solo `FROM qwen2.5:1.5b-instruct-q4_K_M`); su `indice_hash` tiene que ser `sha256:69d1ae90…`. Espera a la corrida de la persona.
 - 0.2.0-4 Avisos a los hermanos: GVE (`LICENSE`, JSON Schema de `gve.evidence/1`, máquina y motor en la evidencia:
   ya pedido por gmod en GVE #17), gmod (etiqueta que fije la API) y Tarkor (el narrador ya se elige con `OLLAMA_MODEL_NARRADOR`;
   falta un flag de `rag-eval` y el modelo en su salida, para que la evidencia diga qué narrador midió). `pendiente`
