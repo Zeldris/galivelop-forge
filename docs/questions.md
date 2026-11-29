@@ -122,21 +122,27 @@ file (format: header of scripts/questions.py). Answer by number: `questions.py a
 
 ## Q-14
 - Refs: 0.2.0
-- Status: open
+- Status: answered
 - Asked: 2026-11-29
 - Question: ¿Qué cuenta como «gve.evidence/1 válida del narrador» en 0.2.0? a) evidence/1 de rag-eval --narrar (work + reserve) más la cobertura de gve narration; b) solo evidence/1 (recall/MRR)
 - Recommendation: a: gve.evidence/1 de rag-eval --narrar con work y reserve, y la cobertura de entidades de gve narration como señal del narrador (es lo que el GVE ya mide)
+- Answer: a
+- Answered: 2026-11-29
 
 ## Q-15
 - Refs: 0.2.0
-- Status: open
+- Status: answered
 - Asked: 2026-11-29
 - Question: ¿Cómo depende forge del GVE? a) CLI por subproceso (python3 -m gve); b) pip install desde git como extra opcional
 - Recommendation: a: CLI por subproceso; forge sigue en 3.8 y el GVE pide 3.10 y no tiene LICENSE, así que no se puede vendorizar ni importar
+- Answer: a
+- Answered: 2026-11-29
 
 ## Q-16
 - Refs: 0.2.0
-- Status: open
+- Status: answered
 - Asked: 2026-11-29
 - Question: ¿Qué candidato pequeño mide 0.2.0? a) qwen2.5-1.5b-instruct q4_k_m; b) qwen3.5-2b; c) qwen3.5-4b; d) los dos primeros
 - Recommendation: a: qwen2.5-1.5b-instruct:gguf-q4_k_m (apache-2.0, el más probado de los pequeños del catálogo); qwen3.5-2b como segundo si el primero se queda corto
+- Answer: a
+- Answered: 2026-11-29

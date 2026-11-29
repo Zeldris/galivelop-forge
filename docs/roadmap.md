@@ -43,14 +43,15 @@ Abierta el 2026-11-29 (Q-12) con 0.1.0-2/3 aún bloqueadas por gart. Lo que se s
 2026-11-29): el GVE (v0.4.1, Python ≥3.10, sin `LICENSE`) no corre modelos; convierte la salida de `rag-eval` de
 Tarkor en `gve.evidence/1` con `python3 -m gve record` y la comprueba con `gve validate`; el esquema vive en
 `gve/evidence.py`, sin JSON Schema. La señal del narrador es la cobertura de entidades (`gve narration`). gmod
-(v0.1.0, stdlib, MIT) da `detect_hardware` y `recommend(task, machine, catalog)`, sin roles ni CLI. Borrador de
-tareas, a falta de Q-14 a Q-16:
+(v0.1.0, stdlib, MIT) da `detect_hardware` y `recommend(task, machine, catalog)`, sin roles ni CLI. Decidido (Q-14 a Q-16,
+2026-11-29): la evidencia del narrador es `rag-eval --narrar` (work + reserve) más la cobertura de `gve narration`;
+el GVE se usa por CLI en subproceso; el candidato es `qwen2.5-1.5b-instruct:gguf-q4_k_m` (`qwen3.5-2b` de reserva).
 
 - 0.2.0-1 `MeasurePort` sobre el GVE por CLI (`python3 -m gve`, subproceso): `record` y `validate`; falla cerrado
-  con la orden que lo instala si no está. Tests con un `gve` falso. `pendiente`
+  con la orden que lo instala si no está. Tests con un `gve` falso. `en curso`
 - 0.2.0-2 `MachinePort` sobre gmod (`detect_hardware`, `recommend("text", ...)`) y la `Baseline` del objetivo
   narrador: modelo actual `tarkor-narrador-llama31` → `llama3.1-8b-instruct:gguf-q4_k_m` (correspondencia fijada
-  en forge) y el candidato pequeño (Q-16). `pendiente`
+  en forge) y el candidato pequeño `qwen2.5-1.5b-instruct:gguf-q4_k_m` (Q-16). `pendiente`
 - 0.2.0-3 Las dos `gve.evidence/1` del narrador (actual y candidato), lotes `work` y `reserve`, a partir de
   `rag-eval --narrar` de Tarkor. Depende de la máquina: lo corre la persona en la Deck; aquí se ingieren y validan.
   `pendiente`
