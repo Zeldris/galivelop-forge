@@ -1,6 +1,6 @@
 # Aviso para gart (galivelop-artifacts)
 
-**De:** galivelop-forge (`gforge`) · **Fecha:** 2026-11-27 · **Estado:** pendiente de llevar a gart · **Tarea:** 0.1.0-2
+**De:** galivelop-forge (`gforge`) · **Fecha:** 2026-11-27, revisado 2026-11-29 · **Estado:** pendiente de llevar a gart · **Tarea:** 0.1.0-2
 
 Desde forge no se modifica gart: este aviso lo lleva la persona o una sesión que trabaje en gart. Se escribió tras leer
 gart en `main` 2eca8da (solo documentación y flujo, sin código).
@@ -28,7 +28,26 @@ gart en `main` 2eca8da (solo documentación y flujo, sin código).
    O el validador evita lo que exige 3.10 (`match`, `X | Y` en anotaciones evaluadas…), o forge sube su mínimo a
    3.10; forge prefiere lo primero. Hay que decidirlo antes de vendorizar.
 
+## Revisión del 2026-11-29 (gart en `main` 7d26869)
+
+gart ya tiene código (PR #1: `KindId`, `validate`/`check_schema`, `canon`), pero sigue sin lo que forge necesita para
+vendorizar:
+
+- Punto 1 (alta de `gforge`): sin atender. Falta `gart/namespaces.json` (ADR 0011 de gart, hito gart-H11).
+- Punto 2 (versión vendorizable): a medias. El paquete existe; no hay número de versión (ni `VERSION`, ni
+  `__version__`, ni `pyproject.toml`) ni ninguna etiqueta.
+- Punto 3 (ADR 0002): gart decidió otro formato en sus ADR 0012 y 0014: Semver y un `VENDOR.json` (`gart.vendor/0`)
+  que genera `gart vendor`, con el sha256 de cada archivo copiado. **forge lo acepta en lugar de su `SHA256SUMS`.** El
+  kit `gart vendor` aún no existe (gart-H11).
+- Punto 4 (licencia): sin atender. Sigue sin `LICENSE` en la raíz.
+- Punto 5 (Python): sin decisión escrita; el DDD de gart sigue en ≥ 3.10. **forge necesita 3.8.** El código actual
+  usa `from __future__ import annotations` y no tiene `match` ni `removeprefix`, así que hoy parece compatible, pero
+  nadie lo ha probado. Lo que forge pide es que gart lo asuma como garantía y lo compruebe en su check.
+
 ## Qué hace forge mientras
 
 Las tareas 0.1.0-2 (vendorizar) y 0.1.0-3 (esquema `gforge.dataset/0` validado en gart) quedan bloqueadas; forge
 sigue con 0.1.0-4 a 0.1.0-7, que no dependen de gart (respuestas a Q-1..Q-3, `docs/questions.md`).
+Desde el 2026-11-29, forge adelanta lo que no necesita la copia: el test de huella con el formato `gart.vendor/0`, la
+compatibilidad de gart con Python 3.8 y un borrador del esquema `gforge.dataset/0`. No se vendoriza nada hasta que
+gart tenga etiqueta y licencia.
