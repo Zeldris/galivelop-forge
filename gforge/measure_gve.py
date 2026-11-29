@@ -34,6 +34,9 @@ class RagEvalRun(NamedTuple):
     work: Union[str, Path]
     reserve: Union[str, Path, None]
     commit: Optional[str] = None
+    lore: Union[str, Path, None] = None
+    """Directory with the lore sources; real GVE refuses the record as evidence without its hash."""
+    index_hash: Optional[str] = None
 
 
 class GveMeasurement(NamedTuple):
@@ -103,6 +106,10 @@ class GveMeasurePort(MeasurePort):
                 "--project", self.project, "--out-dir", self.out_dir, "--json"]
         if run.commit:
             args += ["--commit", run.commit]
+        if run.lore:
+            args += ["--lore", str(run.lore)]
+        if run.index_hash:
+            args += ["--index-hash", run.index_hash]
         made = self._ok("record", args)
         path = made.get("path")
         if not path:

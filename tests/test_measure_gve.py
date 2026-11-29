@@ -17,7 +17,7 @@ cmd = a[0]
 if cmd == "record":
     out = opt("--out-dir"); os.makedirs(out, exist_ok=True)
     p = os.path.join(out, "20260101T000000Z-deadbeef.json")
-    json.dump({"schema": "gve.evidence/1", "run": {"id": "r1"}}, open(p, "w"))
+    json.dump({"schema": "gve.evidence/1", "run": {"id": "r1"}, "argv": a}, open(p, "w"))
     print(json.dumps({"id": "r1", "path": p, "valid": True, "reasons": [], "limitations": []}))
 elif cmd == "validate":
     if os.environ.get("FAKE_VALIDATE_FAIL"):
@@ -59,6 +59,12 @@ class GveMeasureTest(unittest.TestCase):
         self.assertEqual(res.record["run"]["id"], "r1")
         self.assertEqual(sorted(res.coverage["batches"]), ["reserve", "work"])
         self.assertEqual(self.port().baseline(None, self.run_of()).record["schema"], "gve.evidence/1")
+
+    def test_lore_and_index_hash_reach_gve(self):
+        run = self.run_of()._replace(lore="/lore", index_hash="ih1")
+        argv = self.port().measure(None, run).record["argv"]
+        self.assertEqual(argv[argv.index("--lore") + 1], "/lore")
+        self.assertEqual(argv[argv.index("--index-hash") + 1], "ih1")
 
     def test_gve_missing(self):
         with self.assertRaises(PortUnavailable) as cm:

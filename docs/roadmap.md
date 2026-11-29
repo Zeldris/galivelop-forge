@@ -48,7 +48,7 @@ Tarkor en `gve.evidence/1` con `python3 -m gve record` y la comprueba con `gve v
 el GVE se usa por CLI en subproceso; el candidato es `qwen2.5-1.5b-instruct:gguf-q4_k_m` (`qwen3.5-2b` de reserva).
 
 - 0.2.0-1 `MeasurePort` sobre el GVE por CLI (`python3 -m gve`, subproceso): `record` y `validate`; falla cerrado
-  con la orden que lo instala si no está. Tests con un `gve` falso. `hecho`: `gforge/measure_gve.py` (`GveMeasurePort`, `RagEvalRun`; `record --json`, `validate --json`, `narration --json`; exige lotes work y reserve).
+  con la orden que lo instala si no está. Tests con un `gve` falso. `hecho`: `gforge/measure_gve.py` (`GveMeasurePort`, `RagEvalRun`; `record --json`, `validate --json`, `narration --json`; exige lotes work y reserve; `lore` e `index_hash` pasan a `--lore`/`--index-hash`, sin los que el GVE real no da el registro por evidencia). Probado a mano contra el GVE v0.4.1 real con `narrar-trabajo/reserva.json` de su `docs/evidence/tarkor/2026-11-21-0.3/n5` y el lore de Tarkor en 60cc6b6: `gve.evidence/1` válida (470 + 40 casos), cobertura media 0,209 / 0,184 (2026-11-29).
 - 0.2.0-2 `MachinePort` sobre gmod (`detect_hardware`, `recommend("text", ...)`) y la `Baseline` del objetivo
   narrador: modelo actual `tarkor-narrador-llama31` → `llama3.1-8b-instruct:gguf-q4_k_m` (correspondencia fijada
   en forge) y el candidato pequeño `qwen2.5-1.5b-instruct:gguf-q4_k_m` (Q-16). `pendiente`
