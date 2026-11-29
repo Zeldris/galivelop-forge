@@ -1,4 +1,4 @@
-<!-- galivelop-workflow v0.9.1 -->
+<!-- galivelop-workflow v0.10.0 -->
 # gw-opt-tokens — notas del proyecto
 
 Las lee la skill `gw-opt-tokens` antes de proponer nada, y se actualizan cuando la persona aprueba un cambio. El flujo
@@ -20,6 +20,9 @@ las crea una vez; desde entonces son del proyecto.
 
 - Un test o módulo editado en varios ajustes seguidos se releyó 6 veces (`tests/test_source_tarkor.py`): léelo una vez
   entero antes de editar y agrupa los ajustes en una sola pasada.
+
+- En `/gw-update`, compara plantillas con `git diff -w --word-diff` (el reajuste de líneas no es cambio) y reparte a un
+  subagente ligero la lectura de lo que pase de ~200 líneas: un diff de plantillas leído entero se arrastró ~100 k.
 
 ## Ajustes en vigor
 
