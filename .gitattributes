@@ -1,2 +1,4 @@
 # galivelop-workflow: the token ledger only grows, branches merge by keeping both
 docs/metrics/ledger.jsonl merge=union
+# galivelop-forge: vendor/ se copia byte a byte y su huella (VENDOR.json) se calcula sobre los bytes; sin conversión de fin de línea
+vendor/** -text

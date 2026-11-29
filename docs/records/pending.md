@@ -17,3 +17,17 @@ Lo que queda abierto; la bitácora solo apunta aquí. Se añade y se quita en es
 - **Leve:** registrar `docs/roadmap.md` en `plan`/`roadmapFiles` de `.claude/gw.json` cuando se compruebe que su
   formato casa con lo que espera el flujo.
 - **0.1.0-6, observación:** `_seed` trata igual `1` y `"1"`; un kill duro puede dejar un `.build-*` huérfano (no se puede cubrir).
+- **0.1.0-2/3, revisión de bloque 2026-11-29, leves** (borradores adelantados; cerrar al traer gart a `vendor/`):
+  - `tests/vendorcheck.py:51`: `"__pycache__/" not in "/" + rel` también descarta `x__pycache__/…`; usar `"/__pycache__/"`.
+  - `tests/vendorcheck.py:49`: `os.walk` no entra en enlaces a carpeta y no los da por «extra».
+  - `tests/vendorcheck.py:70`: el `open()` de la huella lanza `OSError` suelto en vez de `VendorError` con el archivo.
+  - `gforge/schemas/gforge.dataset.0.json:35`: acepta `seed`/`ids` vacíos, `fractions` = 1 y cualquier `licence.url`;
+    `minLength: 1` y que `verify` compruebe rango y url, o corregir el `$comment`.
+  - `gforge/schemas/gforge.dataset.0.json:19`: enums de spdx y condiciones y `$defs/name.pattern` copiados a mano de
+    `gforge/datasets.py` (`LICENCES`, `BY/NC/SA`, `_NAME`) sin test que los iguale.
+  - `tests/test_dataset_schema.py:73`: solo compara claves de primer nivel; lo anidado solo lo mira `Conformance`, que
+    hoy se salta. Al cerrar 0.1.0-2, que los tests de vendor fallen en vez de saltarse si falta la copia.
+  - `tests/test_dataset_schema.py:17`: palabras clave copiadas de `gart.schema` (`ANNOTATIONS`/`VALIDATING`); importar
+    las de `vendor/` cuando exista, o apuntar el commit de gart de donde salen.
+  - `tests/test_dataset_schema.py:86`: si `gart` ya está en `sys.modules` (instalado), la conformidad se mide contra
+    otra copia; comprobar `gart_schema.__file__` o cargar por ruta.
