@@ -21,6 +21,9 @@ las crea una vez; desde entonces son del proyecto.
 - Un test o módulo editado en varios ajustes seguidos se releyó 6 veces (`tests/test_source_tarkor.py`): léelo una vez
   entero antes de editar y agrupa los ajustes en una sola pasada.
 
+- En `/gw-update`, compara plantillas con `git diff -w --word-diff` (el reajuste de líneas no es cambio) y reparte a un
+  subagente ligero la lectura de lo que pase de ~200 líneas: un diff de plantillas leído entero se arrastró ~100 k.
+
 ## Ajustes en vigor
 
 - Ventana de compactación automática: `CLAUDE_CODE_AUTO_COMPACT_WINDOW` en `.claude/settings.json`.
