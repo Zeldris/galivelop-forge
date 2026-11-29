@@ -24,6 +24,9 @@ las crea una vez; desde entonces son del proyecto.
 - En `/gw-update`, compara plantillas con `git diff -w --word-diff` (el reajuste de líneas no es cambio) y reparte a un
   subagente ligero la lectura de lo que pase de ~200 líneas: un diff de plantillas leído entero se arrastró ~100 k.
 
+- La bitácora (`docs/handoff.md`) se leyó 7 veces y `docs/records/aviso-gart.md` 5 en una sesión (~85 k arrastrados):
+  se leen una vez por sesión; un campo suelto, con `recover.py --state` o `grep -n` (P1, retro 2026-11-29).
+
 ## Ajustes en vigor
 
 - Ventana de compactación automática: `CLAUDE_CODE_AUTO_COMPACT_WINDOW` en `.claude/settings.json`.
@@ -37,3 +40,5 @@ las crea una vez; desde entonces son del proyecto.
   fijo), 1,53 M de entrada; con los subagentes (reviewer sonnet 5 llamadas, worker opus 9), 1,95 M.
 - 2026-11-27, sesión 3a868f3e (0.1.0-9, fase 1 y arreglos): 31 llamadas, contexto medio 105 k (76 % arranque fijo),
   3,27 M de entrada; con los subagentes (reviewer opus 7 llamadas), 3,84 M. Sin compactaciones.
+- 2026-11-29, sesión 1beba623 (0.1.0-2/3 adelantadas): 39 llamadas, contexto medio 73 k (29 % arranque fijo), 2,86 M
+  de entrada; con los subagentes (worker sonnet 19, Explore sonnet 7), 3,89 M. Sin compactaciones.

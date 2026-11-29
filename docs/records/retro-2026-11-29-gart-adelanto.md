@@ -1,6 +1,6 @@
 # Retro — `claude/gart-adelanto` (0.1.0-2/3 adelantadas), 2026-11-29
 
-**Estado:** pendiente de la persona.
+**Estado:** aprobada por la persona (2026-11-29, «1. ok, 2. ok, 3. ok, 4. ok»); P1 aplicada; P2 y P3 apuntadas para el flujo; barrido decidido: sin tarea nueva.
 
 ## Medida (gw-opt-tokens, desde 505926b)
 
