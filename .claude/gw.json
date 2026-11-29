@@ -1,6 +1,6 @@
 {
   "$schema": "gw/schema/gw.schema.json",
-  "version": "0.9.1",
+  "version": "0.10.0",
   "schemaVersion": 2,
   "languages": {
     "code": "en",
@@ -291,7 +291,10 @@
   },
   "logSections": [],
   "designReferences": [],
-  "authorDeny": ["noreply@anthropic.com", "Claude"],
+  "authorDeny": [
+    "noreply@anthropic.com",
+    "Claude"
+  ],
   "protectedPaths": [],
   "staleRefs": [],
   "linkRoots": [],
@@ -310,7 +313,9 @@
     "rules": [],
     "command": ""
   },
-  "plan": ["docs/roadmap.md"],
+  "plan": [
+    "docs/roadmap.md"
+  ],
   "taskId": "\\d+\\.\\d+\\.\\d+-\\d+",
   "subagentCap": 30,
   "subagentCapStep": 10,
