@@ -104,14 +104,18 @@ file (format: header of scripts/questions.py). Answer by number: `questions.py a
 
 ## Q-12
 - Refs: 0.2.0
-- Status: open
+- Status: answered
 - Asked: 2026-11-29
 - Question: ¿Abrimos 0.2.0 (línea base: gve.evidence/1 del narrador para el modelo actual y el candidato pequeño) aunque 0.1.0 siga sin cerrar? a) sí, ya; b) no, esperar a gart
 - Recommendation: a) abrir 0.2.0 ya, con 0.1.0-2/3 aún bloqueadas por gart (0.2.0 mide el narrador con GVE y no necesita gart): lo primero, un subagente lee GVE y gmod y devuelve un resumen con rutas para detallar las tareas de 0.2.0
+- Answer: a
+- Answered: 2026-11-29
 
 ## Q-13
 - Refs: 0.2.0
-- Status: open
+- Status: answered
 - Asked: 2026-11-29
 - Question: ¿Quito del roadmap el bloqueo «GVE 0.3, gmod» de 0.2.0?
 - Recommendation: ok: actualizar en el roadmap el estado de 0.2.0 (GVE ya en v0.4.1 y gmod en v0.1.0: deja de estar bloqueado por ellos)
+- Answer: ok
+- Answered: 2026-11-29

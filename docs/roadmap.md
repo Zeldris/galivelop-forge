@@ -8,7 +8,7 @@ sus tareas están hechas y se cumple su «Pasa si».
 |---|---|---|---|---|
 | 0.0.1 | F-1 + F0 | DDD borrador 2, ADR 0001-0013, reglas y roadmap en `main`. | — | hecho |
 | 0.1.0 | F1 Datos | Un export real de Tarkor entra como `gforge.dataset/0` válido en gart, con las invariantes 1, 2, 3, 7, 9 y 10 con su test. | gart (alta de `gforge`) | pendiente |
-| 0.2.0 | F2 Línea base | Hay una `gve.evidence/1` válida del narrador para el modelo actual y para el candidato pequeño. | GVE 0.3, gmod | bloqueado (GVE 0.3, gmod) |
+| 0.2.0 | F2 Línea base | Hay una `gve.evidence/1` válida del narrador para el modelo actual y para el candidato pequeño. | GVE 0.3, gmod | abierta (GVE v0.4.1 y gmod v0.1.0 publicados; Q-12, 2026-11-29) |
 | 0.3.0 | F3 Peldaño 1 | Prompt y Modelfile del narrador tienen su `gve.comparison/1` y `next_rung` decide con ella. | 0.2.0, grun | bloqueado (0.2.0, grun) |
 | 0.4.0 | F4 Peldaño 2 | Un SFT con LoRA/QLoRA hecho fuera de la Deck da un GGUF que corre en la Deck y tiene su medida. | 0.3.0 | bloqueado (0.3.0) |
 | 0.5.0 | F5 Publicación | El primer modelo que pasa se publica solo en Hugging Face con su `gforge.card/0`. | 0.4.0, credencial de HF | bloqueado (0.4.0) |
