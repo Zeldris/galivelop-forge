@@ -37,7 +37,29 @@ sus tareas están hechas y se cumple su «Pasa si».
 - 0.1.0-10 Barrido de leves de `gforge/datasets.py` (retro 2026-11-27). `_record` falla con `DatasetError` ante un slot `__dict__`; `_publish` avisa si falla el fsync del directorio padre; el docstring de `build` dice la excepción del directorio de versión vacío. `hecho`, con test rojo sin arreglo en los dos primeros.
 - 0.1.0-12 Falso positivo de teléfono con una fecha ISO con rango (`2026-07-21/22`, 10 dígitos), visto al leer el export real de destilación de Tarkor. `hecho`: `_has_phone` descarta el tramo de dígitos que es entero una fecha ISO; una pegada a otros grupos de dígitos, con cualquier separador (`(91) 2026-07-21`, `91  2026-07-21`), sigue contando (arreglo de la revisión de fase 1). Test rojo sin arreglo.
 
-## 0.2.0 en adelante
+## 0.2.0: línea base (F2)
+
+Abierta el 2026-11-29 (Q-12) con 0.1.0-2/3 aún bloqueadas por gart. Lo que se sabe de los hermanos (lectura del
+2026-11-29): el GVE (v0.4.1, Python ≥3.10, sin `LICENSE`) no corre modelos; convierte la salida de `rag-eval` de
+Tarkor en `gve.evidence/1` con `python3 -m gve record` y la comprueba con `gve validate`; el esquema vive en
+`gve/evidence.py`, sin JSON Schema. La señal del narrador es la cobertura de entidades (`gve narration`). gmod
+(v0.1.0, stdlib, MIT) da `detect_hardware` y `recommend(task, machine, catalog)`, sin roles ni CLI. Borrador de
+tareas, a falta de Q-14 a Q-16:
+
+- 0.2.0-1 `MeasurePort` sobre el GVE por CLI (`python3 -m gve`, subproceso): `record` y `validate`; falla cerrado
+  con la orden que lo instala si no está. Tests con un `gve` falso. `pendiente`
+- 0.2.0-2 `MachinePort` sobre gmod (`detect_hardware`, `recommend("text", ...)`) y la `Baseline` del objetivo
+  narrador: modelo actual `tarkor-narrador-llama31` → `llama3.1-8b-instruct:gguf-q4_k_m` (correspondencia fijada
+  en forge) y el candidato pequeño (Q-16). `pendiente`
+- 0.2.0-3 Las dos `gve.evidence/1` del narrador (actual y candidato), lotes `work` y `reserve`, a partir de
+  `rag-eval --narrar` de Tarkor. Depende de la máquina: lo corre la persona en la Deck; aquí se ingieren y validan.
+  `pendiente`
+- 0.2.0-4 Avisos a los hermanos: GVE (`LICENSE`, JSON Schema de `gve.evidence/1`, máquina y motor en la evidencia:
+  ya pedido por gmod en GVE #17), gmod (etiqueta que fije la API) y Tarkor (modelo del narrador configurable en
+  `rag-eval`). `pendiente`
+- 0.2.0-5 Revisión, retro y subida a `main` con la confirmación de la persona. `pendiente`
+
+## 0.3.0 en adelante
 
 Las tareas se detallan al abrir cada versión, con los DDD de gmod y grun y la versión 0.3 del GVE ya disponibles. Lo
 que no se puede probar con tests aquí (la Deck, una GPU alquilada) se apunta como pendiente, con quién lo comprueba y
