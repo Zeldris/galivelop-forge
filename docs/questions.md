@@ -146,3 +146,17 @@ file (format: header of scripts/questions.py). Answer by number: `questions.py a
 - Recommendation: a: qwen2.5-1.5b-instruct:gguf-q4_k_m (apache-2.0, el más probado de los pequeños del catálogo); qwen3.5-2b como segundo si el primero se queda corto
 - Answer: a
 - Answered: 2026-11-29
+
+## Q-17
+- Refs: 0.2.0-3
+- Status: open
+- Asked: 2026-11-29
+- Question: ¿Evidencia del modelo actual (tarkor-narrador-llama31)? a) reutilizar la de n5 del GVE (Tarkor 60cc6b6) y correr solo el candidato en ese commit; b) correr los dos de nuevo en el commit actual de Tarkor
+- Recommendation: a: ya está validada en 0.2.0-1 (470 + 40 casos, cobertura 0,209 / 0,184); ahorra más de 2 h de Deck. El candidato se corre en el mismo commit 60cc6b6 con el mismo índice (sha256:69d1ae90…) para que la comparación valga
+
+## Q-18
+- Refs: 0.2.0-3
+- Status: open
+- Asked: 2026-11-29
+- Question: ¿Cómo se monta el candidato en Ollama (OLLAMA_MODEL_NARRADOR)? a) tarkor-narrador-qwen25 con el Modelfile.llama31 cambiando solo FROM; b) la etiqueta qwen2.5:1.5b-instruct-q4_K_M tal cual
+- Recommendation: a: mismo Modelfile.llama31 (SYSTEM, num_ctx 8192) cambiando solo FROM a qwen2.5:1.5b-instruct-q4_K_M; con la etiqueta pelada se mediría el prompt y no el modelo

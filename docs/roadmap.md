@@ -54,10 +54,13 @@ el GVE se usa por CLI en subproceso; el candidato es `qwen2.5-1.5b-instruct:gguf
   en forge) y el candidato pequeño `qwen2.5-1.5b-instruct:gguf-q4_k_m` (Q-16). `hecho`: `gforge/machine_gmod.py` (`GmodMachinePort`, `BaseModelQuery`; gmod no se importa: un puente `python3 -c` imprime un JSON, falla cerrado con la orden que instala gmod; `register` no existe en gmod v0.1.0 y da `PortUnavailable`) y `gforge/narrator_baseline.py` (`narrator_baseline`, `Baseline`, falla cerrado si el candidato no cabe). Nota: qwen3.5-2b solo tiene `gguf-q8_0` en el catálogo de gmod, la reserva sería esa variante. Probado contra el gmod real en `steam-deck`: ambas variantes `fits`.
 - 0.2.0-3 Las dos `gve.evidence/1` del narrador (actual y candidato), lotes `work` y `reserve`, a partir de
   `rag-eval --narrar` de Tarkor. Depende de la máquina: lo corre la persona en la Deck; aquí se ingieren y validan.
-  `pendiente`
+  `en curso`: leído Tarkor (2026-11-29). `npm run -s rag-eval -- --json --narrar` en `backend/` (`IA_PERFIL=deck`);
+  work = casos por defecto (470), reserve = `--casos ia/rag-casos-reserva.jsonl`; el narrador sale solo de la variable
+  `OLLAMA_MODEL_NARRADOR` (solo Ollama; un GGUF se importa con `ollama create`). La evidencia actual de n5 del GVE es
+  de Tarkor 60cc6b6 con `tarkor-narrador-llama31`. Espera a Q-17 y Q-18.
 - 0.2.0-4 Avisos a los hermanos: GVE (`LICENSE`, JSON Schema de `gve.evidence/1`, máquina y motor en la evidencia:
-  ya pedido por gmod en GVE #17), gmod (etiqueta que fije la API) y Tarkor (modelo del narrador configurable en
-  `rag-eval`). `pendiente`
+  ya pedido por gmod en GVE #17), gmod (etiqueta que fije la API) y Tarkor (el narrador ya se elige con `OLLAMA_MODEL_NARRADOR`;
+  falta un flag de `rag-eval` y el modelo en su salida, para que la evidencia diga qué narrador midió). `pendiente`
 - 0.2.0-5 Revisión, retro y subida a `main` con la confirmación de la persona. `pendiente`
 
 ## 0.3.0 en adelante
