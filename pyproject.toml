@@ -15,3 +15,6 @@ unsloth = ["unsloth"]
 
 [tool.setuptools]
 packages = ["gforge", "gforge.sources"]
+
+[tool.setuptools.package-data]
+gforge = ["schemas/*.json"]
