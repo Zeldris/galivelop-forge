@@ -1,6 +1,6 @@
 # Retro 2026-11-29 — actualización del flujo a v0.10.0
 
-**Estado:** pendiente de la decisión de la persona sobre P1-P4 (la retro se presenta, no se ha decidido).
+**Estado:** aprobada y aplicada (P1, P2, P3, P4); P2 y P3 quedan como notas para el flujo (`## For Galivelop-workflow`).
 
 Sesión: `/gw-update` de v0.9.1 a v0.10.0 (110 archivos del flujo, 4 marcadores, un punto añadido a `CLAUDE.md`), un
 merge con otra sesión que había subido la bitácora, CI verde y fase 1 trivial sin hallazgos.
