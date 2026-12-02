@@ -1,6 +1,6 @@
 # Aviso para gart (galivelop-artifacts)
 
-**De:** galivelop-forge (`gforge`) · **Fecha:** 2026-11-27, revisado 2026-11-29 · **Estado:** pendiente de llevar a gart · **Tarea:** 0.1.0-2
+**De:** galivelop-forge (`gforge`) · **Fecha:** 2026-11-27, revisado 2026-12-02 · **Estado:** pendiente de llevar a gart · **Tarea:** 0.1.0-2
 
 Desde forge no se modifica gart: este aviso lo lleva la persona o una sesión que trabaje en gart. Se escribió tras leer
 gart en `main` 2eca8da (solo documentación y flujo, sin código).
@@ -43,6 +43,19 @@ vendorizar:
 - Punto 5 (Python): sin decisión escrita; el DDD de gart sigue en ≥ 3.10. **forge necesita 3.8.** El código actual
   usa `from __future__ import annotations` y no tiene `match` ni `removeprefix`, así que hoy parece compatible, pero
   nadie lo ha probado. Lo que forge pide es que gart lo asuma como garantía y lo compruebe en su check.
+
+## Revisión del 2026-12-02 (gart en `main` 760ffbc)
+
+Lo que ya está: `gart/namespaces.json` con el espacio `gforge` dado de alta (punto 1); `__version__ = "0.1.0"`
+(punto 2); el kit `gart vendor` con `gart/vendor.py`, el esquema `gart.vendor/0` y la plantilla de test (punto 3);
+`release.yml` y `scripts/release_check.py`. Lo que falta para que forge vendorice:
+
+1. **Etiqueta `v0.1.0`** y `docs/releases/0.1.0.vendor.json` (el CHANGELOG dice «sin publicar»; los pone la persona).
+2. **`LICENSE`** en la raíz (punto 4, sin atender).
+3. **El campo `repo` del espacio `gforge`** dice `gforge`; el repo se llama `galivelop-forge`. Corregirlo o confirmar
+   que `gforge` es el nombre definitivo (Q-51 de gart: faltan por apuntar los repos de gve, gmod, grun, gforge y gworld).
+4. **Python 3.8** (punto 5): sin `pyproject.toml` ni prueba de 3.8 en el check de gart (no aparece «3.8» en
+   `tests/` ni `.github/`). Sigue pendiente que gart lo asuma y lo compruebe.
 
 ## Qué hace forge mientras
 
