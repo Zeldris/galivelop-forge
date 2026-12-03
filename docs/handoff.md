@@ -20,7 +20,7 @@ F0: el DDD con las decisiones de §8 cerradas y el reparto en versiones; espera 
 
 ## Hecho (5 últimas)
 
-1. 2026-12-03 — flujo actualizado a Galivelop-workflow v0.10.1 (/gw-update): 115 archivos del flujo, `settings.json` con el gancho de rama protegida ampliado (`push_files`, `create_or_update_file`, `delete_file`), `AGENTS.md` fusionado (conservados el punto de identidad del commit, «no se sigue con nada más» y «Reglas del proyecto»), marcadores a v0.10.1; doctor sin FAIL, `apply.py --check` en 0.
+1. 2026-12-03 — flujo actualizado a Galivelop-workflow v0.10.1 (/gw-update): 115 archivos del flujo, `settings.json` con el gancho de rama protegida ampliado (`push_files`, `create_or_update_file`, `delete_file`), `AGENTS.md` fusionado (conservados el punto de identidad del commit, «no se sigue con nada más» y «Reglas del proyecto»), marcadores a v0.10.1; doctor sin FAIL, `apply.py --check` en 0. Fase 1 (revisión del diff contra `main`): sin hallazgos; cerrados en `pending.md` la guarda de `push_files`/`create_or_update_file` y `</dev/null`.
 2. 2026-11-29 — flujo actualizado a Galivelop-workflow v0.10.0 (/gw-update): 110 archivos del flujo, marcadores, punto «Sin firmas de Claude» en CLAUDE.md; retro P1-P4 aprobada.
 3. 2026-11-27 — 0.1.0-7: `gforge/datasets.py`: `build` (criba, parte, escribe `datasets/<objetivo>/<versión>/` con `LICENSE` y `manifest.json` `gforge.dataset/0`), `combine`/`model_licence` (unión de condiciones; licencia desconocida o ausente falla), la versión no se sobrescribe, los rechazados van por id y regla sin texto.
 4. 2026-11-27 — 0.1.0-6: particiones deterministas (`gforge/splits.py`): cubo = sha256(semilla, id), test < val < train; id repetido o semilla vacía fallan con motivo.
