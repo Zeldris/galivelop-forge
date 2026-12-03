@@ -1,4 +1,4 @@
-<!-- galivelop-workflow v0.10.0 -->
+<!-- galivelop-workflow v0.10.1 -->
 # gw-opt-tokens — notas del proyecto
 
 Las lee la skill `gw-opt-tokens` antes de proponer nada, y se actualizan cuando la persona aprueba un cambio. El flujo
@@ -26,6 +26,11 @@ las crea una vez; desde entonces son del proyecto.
 
 - La bitácora (`docs/handoff.md`) se leyó 7 veces y `docs/records/aviso-gart.md` 5 en una sesión (~85 k arrastrados):
   se leen una vez por sesión; un campo suelto, con `recover.py --state` o `grep -n` (P1, retro 2026-11-29).
+
+- En `/gw-update`, la lectura de solo lectura (tabla de `AGENTS.md`, diffs de plantillas) va a un `gw-worker`, no a
+  `general-purpose`: arranca con ~31 k y no con ~76 k (~130 k de entrada menos en 3 llamadas; medido 2026-12-03).
+- Del CHANGELOG del flujo se imprime solo la sección del idioma (`### ES`): la entrada entera, en dos idiomas, se
+  arrastró ~81 k en 28 llamadas (retro 2026-12-03; la petición al flujo va en la retro).
 
 ## Ajustes en vigor
 
