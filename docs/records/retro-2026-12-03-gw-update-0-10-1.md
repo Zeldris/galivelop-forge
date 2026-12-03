@@ -37,7 +37,7 @@ Write; el encargo de solo lectura lo cubre.
 
 ## Barrido de leves
 
-No se cierra bloque ni versión; no procede. Abiertos hoy en `pending.md`: sin script con dos o más leves.
+No se cierra bloque ni versión, así que no se propone barrido: ningún script tiene dos o más leves abiertos en `pending.md`.
 
 ## Para Galivelop-workflow
 
