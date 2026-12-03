@@ -1,6 +1,6 @@
 # Retro 2026-12-03 — actualización del flujo a v0.10.1
 
-**Estado:** pendiente de decisión de la persona (R1, R2, R3).
+**Estado:** aprobada y aplicada la parte de `gw-opt-tokens`; R1, R2 y R3 aprobadas por la persona (2026-12-03) como peticiones al flujo, recogidas bajo «Para Galivelop-workflow».
 
 Aplicadas ya con la aprobación de `gw-opt-tokens` (2026-12-03): lectura de solo lectura de `/gw-update` a un
 `gw-worker`, y solo la sección `### ES` del CHANGELOG; constan en `.claude/gw/gw-opt-tokens.md` y
