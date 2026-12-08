@@ -1,6 +1,6 @@
 # Retro 2026-12-08 — actualización del flujo a v0.10.2
 
-**Estado:** pendiente (presentada a la persona; sin decidir).
+**Estado:** aprobada por la persona (2026-12-08): T1 aplicada en `.claude/gw/gw-update.md` y `gw-opt-tokens.md`; R1-R3 recogidas bajo «Para Galivelop-workflow».
 
 ## Qué pasó
 

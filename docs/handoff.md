@@ -20,11 +20,11 @@ F0: el DDD con las decisiones de §8 cerradas y el reparto en versiones; espera 
 
 ## Hecho (5 últimas)
 
-1. 2026-12-08 — quitada de .claude/settings.json la entrada antigua de review-before-main.sh (duplicada por el matcher nuevo); AGENTS.md cita v0.10.2; doctor sin FAIL.
-2. 2026-12-08 — flujo actualizado a Galivelop-workflow v0.10.2 (/gw-update): 111 archivos del flujo, AGENTS.md fusionado (línea de branchCheck = full; conservadas las reglas del proyecto), marcadores a v0.10.2. Pendiente: quitar de .claude/settings.json la entrada antigua de review-before-main.sh (duplicada por el matcher nuevo; doctor da FAIL).
-3. 2026-12-03 — flujo actualizado a Galivelop-workflow v0.10.1 (/gw-update): 115 archivos del flujo, `settings.json` con el gancho de rama protegida ampliado (`push_files`, `create_or_update_file`, `delete_file`), `AGENTS.md` fusionado (conservados el punto de identidad del commit, «no se sigue con nada más» y «Reglas del proyecto»), marcadores a v0.10.1; doctor sin FAIL, `apply.py --check` en 0. Fase 1 (revisión del diff contra `main`): sin hallazgos; cerrados en `pending.md` la guarda de `push_files`/`create_or_update_file` y `</dev/null`. Fusionada en `main` por PR #1 (8563c03) con confirmación de la persona.
-4. 2026-11-29 — flujo actualizado a Galivelop-workflow v0.10.0 (/gw-update): 110 archivos del flujo, marcadores, punto «Sin firmas de Claude» en CLAUDE.md; retro P1-P4 aprobada.
-5. 2026-11-27 — 0.1.0-7: `gforge/datasets.py`: `build` (criba, parte, escribe `datasets/<objetivo>/<versión>/` con `LICENSE` y `manifest.json` `gforge.dataset/0`), `combine`/`model_licence` (unión de condiciones; licencia desconocida o ausente falla), la versión no se sobrescribe, los rechazados van por id y regla sin texto.
+1. 2026-12-08 — retro de v0.10.2 aprobada (T1 aplicada; R1-R3 al flujo); revisión de código trivial sin hallazgos; subida a main con confirmación de la persona.
+2. 2026-12-08 — quitada de .claude/settings.json la entrada antigua de review-before-main.sh (duplicada por el matcher nuevo); AGENTS.md cita v0.10.2; doctor sin FAIL.
+3. 2026-12-08 — flujo actualizado a Galivelop-workflow v0.10.2 (/gw-update): 111 archivos del flujo, AGENTS.md fusionado (línea de branchCheck = full; conservadas las reglas del proyecto), marcadores a v0.10.2. Pendiente: quitar de .claude/settings.json la entrada antigua de review-before-main.sh (duplicada por el matcher nuevo; doctor da FAIL).
+4. 2026-12-03 — flujo actualizado a Galivelop-workflow v0.10.1 (/gw-update): 115 archivos del flujo, `settings.json` con el gancho de rama protegida ampliado (`push_files`, `create_or_update_file`, `delete_file`), `AGENTS.md` fusionado (conservados el punto de identidad del commit, «no se sigue con nada más» y «Reglas del proyecto»), marcadores a v0.10.1; doctor sin FAIL, `apply.py --check` en 0. Fase 1 (revisión del diff contra `main`): sin hallazgos; cerrados en `pending.md` la guarda de `push_files`/`create_or_update_file` y `</dev/null`. Fusionada en `main` por PR #1 (8563c03) con confirmación de la persona.
+5. 2026-11-29 — flujo actualizado a Galivelop-workflow v0.10.0 (/gw-update): 110 archivos del flujo, marcadores, punto «Sin firmas de Claude» en CLAUDE.md; retro P1-P4 aprobada.
 
 ## Pendiente
 

@@ -47,3 +47,5 @@ las crea una vez; desde entonces son del proyecto.
   3,27 M de entrada; con los subagentes (reviewer opus 7 llamadas), 3,84 M. Sin compactaciones.
 - 2026-11-29, sesión 1beba623 (0.1.0-2/3 adelantadas): 39 llamadas, contexto medio 73 k (29 % arranque fijo), 2,86 M
   de entrada; con los subagentes (worker sonnet 19, Explore sonnet 7), 3,89 M. Sin compactaciones.
+- El rango del CHANGELOG en `/gw-update` se pide con `changelog.py --from --to --lang es`; un `sed` trajo los dos idiomas
+  (~55 k arrastrados, retro 2026-12-08).
