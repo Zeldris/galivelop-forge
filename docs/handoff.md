@@ -20,11 +20,11 @@ F0: el DDD con las decisiones de §8 cerradas y el reparto en versiones; espera 
 
 ## Hecho (5 últimas)
 
-1. 2026-12-08 — confirmado: pushToProtected pr y rama de versión version/0.1.0 creada desde main; mismo flujo en galivelop-evaluator.
-2. 2026-12-08 — la persona fija el flujo de ramas: rama de trabajo → PR → rama de versión → PR → main (en «Reglas del proyecto» de AGENTS.md). Pendiente: confirmar pushToProtected: pr y crear la primera rama de versión.
-3. 2026-12-08 — retro de v0.10.2 aprobada (T1 aplicada; R1-R3 al flujo); revisión de código trivial sin hallazgos; subida a main con confirmación de la persona.
-4. 2026-12-08 — quitada de .claude/settings.json la entrada antigua de review-before-main.sh (duplicada por el matcher nuevo); AGENTS.md cita v0.10.2; doctor sin FAIL.
-5. 2026-12-08 — flujo actualizado a Galivelop-workflow v0.10.2 (/gw-update): 111 archivos del flujo, AGENTS.md fusionado (línea de branchCheck = full; conservadas las reglas del proyecto), marcadores a v0.10.2. Pendiente: quitar de .claude/settings.json la entrada antigua de review-before-main.sh (duplicada por el matcher nuevo; doctor da FAIL).
+1. 2026-12-08 — GVSDealer activado (`gvsd.enabled: true`, `gvsd` 0.1.0a1 instalado, skills `gvsd-send`/`gvsd-inbox` en `.claude/skills/`). Pendiente: el Buzón no se lee aún, `gvsd` no puede clonar `zeldris/gvsd-data` (sin credenciales de GitHub en el contenedor): `gvsd inbox --json`.
+2. 2026-12-08 — confirmado: pushToProtected pr y rama de versión version/0.1.0 creada desde main; mismo flujo en galivelop-evaluator.
+3. 2026-12-08 — la persona fija el flujo de ramas: rama de trabajo → PR → rama de versión → PR → main (en «Reglas del proyecto» de AGENTS.md). Pendiente: confirmar pushToProtected: pr y crear la primera rama de versión.
+4. 2026-12-08 — retro de v0.10.2 aprobada (T1 aplicada; R1-R3 al flujo); revisión de código trivial sin hallazgos; subida a main con confirmación de la persona.
+5. 2026-12-08 — quitada de .claude/settings.json la entrada antigua de review-before-main.sh (duplicada por el matcher nuevo); AGENTS.md cita v0.10.2; doctor sin FAIL.
 
 ## Pendiente
 
