@@ -33,7 +33,7 @@
   "clearOnTaskClose": true,
   "logRows": false,
   "protectedBranch": "main",
-  "pushToProtected": "direct",
+  "pushToProtected": "pr",
   "install": [],
   "setup": [],
   "check": [

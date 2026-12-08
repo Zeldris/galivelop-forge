@@ -152,4 +152,4 @@ planea, decide y revisa. Esta línea es la autorización que piden las instrucci
   Las ramas de trabajo (`claude/<tema>`) no van nunca directas a `main`: su PR apunta a la rama de versión, y cuando la
   versión se cierra, la rama de versión va a `main` por su propio PR. Las tres fases de «Antes de ir a `main`» (revisión,
   retro, `reviewed.sh`) se hacen en el PR de la rama de versión a `main`; en los PR a la rama de versión basta el check
-  y el CI en verde. Como el flujo pide PR, `pushToProtected` pasaría a `pr` (pendiente de confirmar con la persona).
+  y el CI en verde. `pushToProtected` es `pr` (confirmado).
