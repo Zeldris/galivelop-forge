@@ -148,3 +148,8 @@ planea, decide y revisa. Esta línea es la autorización que piden las instrucci
 - Ningún dato personal en el repo; los datasets van en `datasets/` con la licencia de contenido (CC BY-NC-SA 4.0, ADR
   0002) y sin ejemplos de maestros cerrados (ADR 0007). A Hugging Face solo publica `publish`, con la medida del GVE
   en verde (ADR 0004); nada más sale sin confirmación.
+- **Flujo de ramas (la persona, 2026-12-08):** rama de trabajo → PR → rama de versión (`version/<x.y.z>`) → PR → `main`.
+  Las ramas de trabajo (`claude/<tema>`) no van nunca directas a `main`: su PR apunta a la rama de versión, y cuando la
+  versión se cierra, la rama de versión va a `main` por su propio PR. Las tres fases de «Antes de ir a `main`» (revisión,
+  retro, `reviewed.sh`) se hacen en el PR de la rama de versión a `main`; en los PR a la rama de versión basta el check
+  y el CI en verde. Como el flujo pide PR, `pushToProtected` pasaría a `pr` (pendiente de confirmar con la persona).
