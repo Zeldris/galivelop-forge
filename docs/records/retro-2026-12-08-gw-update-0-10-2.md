@@ -42,7 +42,7 @@ tope de 5). Propuesta: que la skill nombre `handoff.py done "<texto>"`. Riesgo: 
 
 ## Barrido de leves
 
-No se cierra bloque ni versión: sin barrido.
+No se cierra bloque ni versión: ningún script tiene dos o más leves abiertos.
 
 ## Para Galivelop-workflow
 
