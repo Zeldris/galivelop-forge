@@ -20,7 +20,7 @@ F0: el DDD con las decisiones de §8 cerradas y el reparto en versiones; espera 
 
 ## Hecho (5 últimas)
 
-1. 2026-12-08 — GVSDealer activado (`gvsd.enabled: true`, `gvsd` 0.1.0a1 instalado, skills `gvsd-send`/`gvsd-inbox` en `.claude/skills/`). Pendiente: el Buzón no se lee aún, `gvsd` no puede clonar `zeldris/gvsd-data` (sin credenciales de GitHub en el contenedor): `gvsd inbox --json`.
+1. 2026-12-08 — GVSDealer activado (`gvsd.enabled: true`, `gvsd` 0.1.0a1 instalado, skills `gvsd-send`/`gvsd-inbox` en `.claude/skills/`). Buzón leído (vacío) tras dar acceso de lectura a `zeldris/gvsd-data` a la sesión.
 2. 2026-12-08 — confirmado: pushToProtected pr y rama de versión version/0.1.0 creada desde main; mismo flujo en galivelop-evaluator.
 3. 2026-12-08 — la persona fija el flujo de ramas: rama de trabajo → PR → rama de versión → PR → main (en «Reglas del proyecto» de AGENTS.md). Pendiente: confirmar pushToProtected: pr y crear la primera rama de versión.
 4. 2026-12-08 — retro de v0.10.2 aprobada (T1 aplicada; R1-R3 al flujo); revisión de código trivial sin hallazgos; subida a main con confirmación de la persona.
