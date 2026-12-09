@@ -20,11 +20,11 @@ F0: el DDD con las decisiones de §8 cerradas y el reparto en versiones; espera 
 
 ## Hecho (5 últimas)
 
-1. 2026-12-08 — GVSDealer activado (`gvsd.enabled: true`, `gvsd` 0.1.0a1 instalado, skills `gvsd-send`/`gvsd-inbox` en `.claude/skills/`). Buzón leído (vacío) tras dar acceso de lectura a `zeldris/gvsd-data` a la sesión.
-2. 2026-12-08 — confirmado: pushToProtected pr y rama de versión version/0.1.0 creada desde main; mismo flujo en galivelop-evaluator.
-3. 2026-12-08 — la persona fija el flujo de ramas: rama de trabajo → PR → rama de versión → PR → main (en «Reglas del proyecto» de AGENTS.md). Pendiente: confirmar pushToProtected: pr y crear la primera rama de versión.
-4. 2026-12-08 — retro de v0.10.2 aprobada (T1 aplicada; R1-R3 al flujo); revisión de código trivial sin hallazgos; subida a main con confirmación de la persona.
-5. 2026-12-08 — quitada de .claude/settings.json la entrada antigua de review-before-main.sh (duplicada por el matcher nuevo); AGENTS.md cita v0.10.2; doctor sin FAIL.
+1. 2026-12-09 — lo público, en inglés (la persona): README traducido y `languages.public.primary: "en"` en `.claude/gw.json`; la descripción del repo ya lo estaba. Las notas de `v0.1.0-pre.1` en inglés están en `docs/records/release-0.1.0.en.md`: la sesión no puede editar releases (403), las pega la persona.
+2. 2026-12-08 — GVSDealer activado (`gvsd.enabled: true`, `gvsd` 0.1.0a1 instalado, skills `gvsd-send`/`gvsd-inbox` en `.claude/skills/`). Buzón leído (vacío) tras dar acceso de lectura a `zeldris/gvsd-data` a la sesión.
+3. 2026-12-08 — confirmado: pushToProtected pr y rama de versión version/0.1.0 creada desde main; mismo flujo en galivelop-evaluator.
+4. 2026-12-08 — la persona fija el flujo de ramas: rama de trabajo → PR → rama de versión → PR → main (en «Reglas del proyecto» de AGENTS.md). Pendiente: confirmar pushToProtected: pr y crear la primera rama de versión.
+5. 2026-12-08 — retro de v0.10.2 aprobada (T1 aplicada; R1-R3 al flujo); revisión de código trivial sin hallazgos; subida a main con confirmación de la persona.
 
 ## Pendiente
 
