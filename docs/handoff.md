@@ -20,7 +20,7 @@ F0: el DDD con las decisiones de §8 cerradas y el reparto en versiones; espera 
 
 ## Hecho (5 últimas)
 
-1. 2026-12-09 — lo público, en inglés (la persona): README traducido y `languages.public.primary: "en"` en `.claude/gw.json`; la descripción del repo ya lo estaba. Las notas de `v0.1.0-pre.1` en inglés están en `docs/records/release-0.1.0.en.md`: la sesión no puede editar releases (403), las pega la persona.
+1. 2026-12-09 — lo público, en inglés (la persona): README traducido y `languages.public.primary: "en"` en `.claude/gw.json`; la descripción del repo ya lo estaba. Las notas de `v0.1.0-pre.1` en inglés están en `docs/records/release-0.1.0.en.md`: la sesión no puede editar releases (403), las pega la persona. Desde aquí, commits y PR también en inglés (regla en «Reglas del proyecto» de AGENTS.md).
 2. 2026-12-08 — GVSDealer activado (`gvsd.enabled: true`, `gvsd` 0.1.0a1 instalado, skills `gvsd-send`/`gvsd-inbox` en `.claude/skills/`). Buzón leído (vacío) tras dar acceso de lectura a `zeldris/gvsd-data` a la sesión.
 3. 2026-12-08 — confirmado: pushToProtected pr y rama de versión version/0.1.0 creada desde main; mismo flujo en galivelop-evaluator.
 4. 2026-12-08 — la persona fija el flujo de ramas: rama de trabajo → PR → rama de versión → PR → main (en «Reglas del proyecto» de AGENTS.md). Pendiente: confirmar pushToProtected: pr y crear la primera rama de versión.

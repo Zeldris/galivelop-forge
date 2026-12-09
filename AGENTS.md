@@ -148,6 +148,10 @@ planea, decide y revisa. Esta línea es la autorización que piden las instrucci
 - Ningún dato personal en el repo; los datasets van en `datasets/` con la licencia de contenido (CC BY-NC-SA 4.0, ADR
   0002) y sin ejemplos de maestros cerrados (ADR 0007). A Hugging Face solo publica `publish`, con la medida del GVE
   en verde (ADR 0004); nada más sale sin confirmación.
+- **Lo público, en inglés (la persona, 2026-12-09):** el repo es público. README, descripción del repo, releases,
+  mensajes de commit (desde bb4494f; el historial no se reescribe) y títulos, descripciones y comentarios de pull
+  request van en inglés. Los trailers siguen como los pide `commit-msg` (`Siguiente:`, que sale de
+  `languages.docs.primary`). `docs/`, la bitácora y las preguntas a la persona siguen en español.
 - **Flujo de ramas (la persona, 2026-12-08):** rama de trabajo → PR → rama de versión (`version/<x.y.z>`) → PR → `main`.
   Las ramas de trabajo (`claude/<tema>`) no van nunca directas a `main`: su PR apunta a la rama de versión, y cuando la
   versión se cierra, la rama de versión va a `main` por su propio PR. Las tres fases de «Antes de ir a `main`» (revisión,
