@@ -4,6 +4,11 @@ Lo que queda abierto; la bitácora solo apunta aquí. Se añade y se quita en es
 
 ## Pendiente
 
+- **Para un agente en local (la persona, 2026-12-09), release en inglés:** la sesión en la nube no puede editar releases
+  (403). Desde local, con `gh` autenticado: título `gforge 0.1.0 (partial): data layer, not yet validated with gart` y
+  notas desde `docs/records/release-0.1.0.en.md` (desde `## What's in`):
+  `gh release edit v0.1.0-pre.1 -R Zeldris/galivelop-forge --title "<título>" --notes-file <(sed -n "/^## What's in/,\$p" docs/records/release-0.1.0.en.md)`.
+  Comprobar en la web que se ve en inglés y quitar esta entrada.
 - **Flujo (Galivelop-workflow), revisión 0.0.1-5, medio:** el matcher de `review-before-main.sh` en
   `.claude/settings.json` solo casa con `mcp__github__…`; un servidor con otro prefijo se salta la marca. Arreglar en
   el repo del flujo y reinstalar.
