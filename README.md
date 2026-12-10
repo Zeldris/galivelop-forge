@@ -1,8 +1,11 @@
 # galivelop-forge
 
-Fábrica de datos y ajuste fino de los modelos locales de Galivelop (paquete `gforge`). Diseño: [`docs/ddd.md`](docs/ddd.md).
+**English** · [Español](README.es.md)
 
-## Licencia
+Data factory and fine-tuning toolkit for Galivelop's local AI models (`gforge` package). Design:
+[`docs/ddd.md`](docs/ddd.md) (in Spanish).
 
-Código bajo MIT ([`LICENSE`](LICENSE)); contenido bajo CC BY-NC-SA 4.0 ([`LICENSE-content.md`](LICENSE-content.md)).
-El material de terceros conserva su licencia: [`THIRD-PARTY.md`](THIRD-PARTY.md).
+## License
+
+Code under MIT ([`LICENSE`](LICENSE)); content under CC BY-NC-SA 4.0 ([`LICENSE-content.md`](LICENSE-content.md)).
+Third-party material keeps its own license: [`THIRD-PARTY.md`](THIRD-PARTY.md).
