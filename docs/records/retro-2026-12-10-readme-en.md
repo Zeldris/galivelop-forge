@@ -1,6 +1,6 @@
 # Retro 2026-12-10 — README en inglés
 
-**Estado:** pendiente de la persona.
+**Estado:** aprobada por la persona (2026-12-10) y aplicada (P1, P2).
 
 ## Qué pasó
 
