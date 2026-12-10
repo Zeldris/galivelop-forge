@@ -164,3 +164,10 @@ file (format: header of scripts/questions.py). Answer by number: `questions.py a
 - Recommendation: a: mismo Modelfile.llama31 (SYSTEM, num_ctx 8192) cambiando solo FROM a qwen2.5:1.5b-instruct-q4_K_M; con la etiqueta pelada se mediría el prompt y no el modelo
 - Answer: a
 - Answered: 2026-11-29
+
+## Q-19
+- Refs: 0.2.0-3
+- Status: open
+- Asked: 2026-12-10
+- Question: ¿Cuándo relanzo la corrida del candidato (~110 min)? a) ya, aunque Portal-Galivelop esté pasando checks; b) cuando me digas que la Deck está libre
+- Recommendation: b: en cuanto cierres la otra sesión; evita frenarla y falsear los tiempos
