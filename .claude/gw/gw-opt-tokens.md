@@ -1,4 +1,4 @@
-<!-- galivelop-workflow v0.10.0 -->
+<!-- galivelop-workflow v0.10.2 -->
 # gw-opt-tokens — notas del proyecto
 
 Las lee la skill `gw-opt-tokens` antes de proponer nada, y se actualizan cuando la persona aprueba un cambio. El flujo
@@ -27,6 +27,11 @@ las crea una vez; desde entonces son del proyecto.
 - La bitácora (`docs/handoff.md`) se leyó 7 veces y `docs/records/aviso-gart.md` 5 en una sesión (~85 k arrastrados):
   se leen una vez por sesión; un campo suelto, con `recover.py --state` o `grep -n` (P1, retro 2026-11-29).
 
+- En `/gw-update`, la lectura de solo lectura (tabla de `AGENTS.md`, diffs de plantillas) va a un `gw-worker`, no a
+  `general-purpose`: arranca con ~31 k y no con ~76 k (~130 k de entrada menos en 3 llamadas; medido 2026-12-03).
+- Del CHANGELOG del flujo se imprime solo la sección del idioma (`### ES`): la entrada entera, en dos idiomas, se
+  arrastró ~81 k en 28 llamadas (retro 2026-12-03; la petición al flujo va en la retro).
+
 ## Ajustes en vigor
 
 - Ventana de compactación automática: `CLAUDE_CODE_AUTO_COMPACT_WINDOW` en `.claude/settings.json`.
@@ -42,3 +47,5 @@ las crea una vez; desde entonces son del proyecto.
   3,27 M de entrada; con los subagentes (reviewer opus 7 llamadas), 3,84 M. Sin compactaciones.
 - 2026-11-29, sesión 1beba623 (0.1.0-2/3 adelantadas): 39 llamadas, contexto medio 73 k (29 % arranque fijo), 2,86 M
   de entrada; con los subagentes (worker sonnet 19, Explore sonnet 7), 3,89 M. Sin compactaciones.
+- El rango del CHANGELOG en `/gw-update` se pide con `changelog.py --from --to --lang es`; un `sed` trajo los dos idiomas
+  (~55 k arrastrados, retro 2026-12-08).

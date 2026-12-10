@@ -1,4 +1,4 @@
-<!-- galivelop-workflow v0.10.0 -->
+<!-- galivelop-workflow v0.10.2 -->
 # Bitácora (traspaso)
 
 > Léela entera al empezar cualquier sesión. Lo que no está subido no existe: commit + push en cada punto estable,
@@ -8,7 +8,7 @@
 
 | Campo | Valor |
 |---|---|
-| **Rama** | `claude/gart-adelanto` (esta sesión, 2026-11-29; salió de `claude/siguiente-ftxnzk` al ver que otra sesión subía allí el flujo v0.10.0, y la trae por merge) |
+| **Rama** | `claude/siguiente-ftxnzk` (2026-12-03; trae `main` por merge, 8563c03) |
 | **Fase / tarea** | Versión 0.1.0 (F1, datos). Hechas 0.1.0-1, -4, -5, -6, -7, -9 y -12 (en `main`, 505926b; detalle en «Hecho»). 0.1.0-2/3 bloqueadas por gart (revisado 2026-11-29 en 7d26869: hay código, pero sin versión ni etiqueta, sin `LICENSE`, sin kit `gart vendor` ni registro de espacios; `records/aviso-gart.md` al día). **Adelantadas sin copiar nada** (la persona, 2026-11-29: «1. a, 2. ok, 3. ok»): `tests/vendorcheck.py` (huella `gart.vendor/0`, campos supuestos), `gforge/schemas/gforge.dataset.0.json`; gart pasa la sintaxis 3.8 con `ast` (sin 3.8 real). Presupuesto de compactaciones: 1. |
 | **Último punto estable** | `claude/gart-adelanto` en `main` = cdab439 (subida directa, fast-forward, confirmada por la persona 2026-11-29: «1. sí»; pre-push en verde, CI verde, marca de revisión cdab439, retro `retro-2026-11-29-gart-adelanto.md` aprobada). Antes: 0.1.0-12 en 505926b; `v0.1.0-pre.1` sobre 74c2004. |
 | **Siguiente paso** | 0.2.0-3 en curso (`roadmap.md`; Q-17/18: n5 del actual frente a `tarkor-narrador-qwen25`, Tarkor 60cc6b6). Corrida relanzada el 2026-12-03 18:58 y **parada por la persona** (37 narraciones a medias en `~/gve-forge/qwen25/`). Para relanzar: `podman start tarkor-postgres` si hace falta, apartar `qwen25/narrar-trabajo.json` y `reg-trabajo.jsonl`, y `cd ~/gve-forge && setsid nohup ./run-qwen25.sh > run.log 2>&1 &` vía `flatpak-spawn --host bash -lic` (~110 min, `FIN OK`). Para pararla: matar por PID los `tsx` (`pkill -f` se mata a sí mismo). Luego: ingerir `~/gve-forge/qwen25/narrar-{trabajo,reserva}.json`, validar `indice_hash` `sha256:69d1ae90…` y comparar con n5. 0.1.0-2/3 bloqueadas por gart. Leves en `docs/records/pending.md`. Aviso Tarkor: Cerebras, Mistral, SambaNova fallan en `.env`. |
@@ -20,11 +20,11 @@ F0: el DDD con las decisiones de §8 cerradas y el reparto en versiones; espera 
 
 ## Hecho (5 últimas)
 
-1. 2026-11-29 — flujo actualizado a Galivelop-workflow v0.10.0 (/gw-update): 110 archivos del flujo, marcadores, punto «Sin firmas de Claude» en CLAUDE.md; retro P1-P4 aprobada.
-2. 2026-11-27 — 0.1.0-7: `gforge/datasets.py`: `build` (criba, parte, escribe `datasets/<objetivo>/<versión>/` con `LICENSE` y `manifest.json` `gforge.dataset/0`), `combine`/`model_licence` (unión de condiciones; licencia desconocida o ausente falla), la versión no se sobrescribe, los rechazados van por id y regla sin texto.
-3. 2026-11-27 — 0.1.0-6: particiones deterministas (`gforge/splits.py`): cubo = sha256(semilla, id), test < val < train; id repetido o semilla vacía fallan con motivo.
-4. 2026-11-27 — 0.1.0-5: filtros de datos personales y de maestro (`gforge/filters.py`, `gforge/teachers.py`); `pyproject.toml` empaqueta también `gforge.sources`.
-5. 2026-11-26 — 0.1.0-2: gart leído con un subagente; sin código, ADR 0002 sin detalle del test de huella, sin LICENSE ni registro de espacios. Preguntas Q-1..Q-3, respondidas: seguir con 0.1.0-4..7 y aviso a gart escrito (`docs/records/aviso-gart.md`, con el choque Python 3.10 frente a 3.8).
+1. 2026-12-08 — retro de v0.10.2 aprobada (T1 aplicada; R1-R3 al flujo); revisión de código trivial sin hallazgos; subida a main con confirmación de la persona.
+2. 2026-12-08 — quitada de .claude/settings.json la entrada antigua de review-before-main.sh (duplicada por el matcher nuevo); AGENTS.md cita v0.10.2; doctor sin FAIL.
+3. 2026-12-08 — flujo actualizado a Galivelop-workflow v0.10.2 (/gw-update): 111 archivos del flujo, AGENTS.md fusionado (línea de branchCheck = full; conservadas las reglas del proyecto), marcadores a v0.10.2. Pendiente: quitar de .claude/settings.json la entrada antigua de review-before-main.sh (duplicada por el matcher nuevo; doctor da FAIL).
+4. 2026-12-03 — flujo actualizado a Galivelop-workflow v0.10.1 (/gw-update): 115 archivos del flujo, `settings.json` con el gancho de rama protegida ampliado (`push_files`, `create_or_update_file`, `delete_file`), `AGENTS.md` fusionado (conservados el punto de identidad del commit, «no se sigue con nada más» y «Reglas del proyecto»), marcadores a v0.10.1; doctor sin FAIL, `apply.py --check` en 0. Fase 1 (revisión del diff contra `main`): sin hallazgos; cerrados en `pending.md` la guarda de `push_files`/`create_or_update_file` y `</dev/null`. Fusionada en `main` por PR #1 (8563c03) con confirmación de la persona.
+5. 2026-11-29 — flujo actualizado a Galivelop-workflow v0.10.0 (/gw-update): 110 archivos del flujo, marcadores, punto «Sin firmas de Claude» en CLAUDE.md; retro P1-P4 aprobada.
 
 ## Pendiente
 
