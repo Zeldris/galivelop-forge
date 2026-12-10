@@ -27,3 +27,5 @@ Lo que queda abierto; la bitácora solo apunta aquí. Se añade y se quita en es
     las de `vendor/` cuando exista, o apuntar el commit de gart de donde salen.
   - `tests/test_dataset_schema.py:86`: si `gart` ya está en `sys.modules` (instalado), la conformidad se mide contra
     otra copia; comprobar `gart_schema.__file__` o cargar por ruta.
+- **0.2.0-1/2, medio:** el código de `claude/gart-adelanto` (`gforge/measure_gve.py`, `machine_gmod.py`,
+  `narrator_baseline.py` y sus tests) no tiene revisión de bloque: pasarla antes de subirlo a `main`.
